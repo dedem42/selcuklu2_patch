@@ -1,6 +1,6 @@
 ﻿{
-    "base_url":  "https://raw.githubusercontent.com/dedem42/vatan2_patch/main/",
-    "updated_at":  "2026-11-28 19:35:49",
+    "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
+    "updated_at":  "2026-11-28 23:52:57",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -239,7 +239,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "E24C0794D3752EE978C264BB2B05909838C70368D078AC8B6A208AE0EDF8A52E",
+                      "sha256":  "557C6F2EB4D538E826A9CF12EEBCBF30D8777C768B1F4377C052F8A6C0DB8630",
                       "size":  1815040
                   },
                   {
@@ -248,5 +248,5 @@
                       "size":  3417600
                   }
               ],
-    "version":  "20261128193549"
+    "version":  "20261128235257"
 }
