@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-11-30 06:08:37",
+    "updated_at":  "2026-11-30 06:14:45",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -79,12 +79,12 @@
                   },
                   {
                       "path":  "pack/patch6.epk",
-                      "sha256":  "5FBCFC186CE2254098E4C618F5551F016D74BEE8AEC7BC97C52947FD6A9D13F8",
-                      "size":  42570428
+                      "sha256":  "24ED6A9CA58A22569B1E01131DB2A81899C7F7020CDE15A83065677E07DA511F",
+                      "size":  42570425
                   },
                   {
                       "path":  "pack/patch6.eix",
-                      "sha256":  "13A73E01D49AB10AF9C7F230F5E764E7D934E95FEE9BEE36818242E82070A166",
+                      "sha256":  "E55B630DEFBD7B3ED135FC0AFCE183A77FE187FD79A25ED4E5C08E738F3AEE2E",
                       "size":  64480
                   },
                   {
@@ -169,8 +169,8 @@
                   },
                   {
                       "path":  "pack/patches.slk",
-                      "sha256":  "9EB9C9C8094E3A5E3930BF640A49AF4BC063B4D8F822E975A5D6D20032479AB0",
-                      "size":  75022957
+                      "sha256":  "54D8E4F35A402D97B2FCF14677F266761959F6329A3B05B22B420A7C432C0CDD",
+                      "size":  75022906
                   },
                   {
                       "path":  "pack/icon.epk",
@@ -239,14 +239,14 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "1E000A74DFEC4872AA228E8A8DE1031434649BFFFF7D9C75BA5DFA51F900D34E",
+                      "sha256":  "9E581B502D87705D6A3E8DE732A54AB4E62498E498AAB6D879B11E3DB0C6A0AA",
                       "size":  1815040
                   },
                   {
                       "path":  "Selcuklu2.bin",
-                      "sha256":  "9B2BE6BCD3252F35D6DE7DA2EBF407C7B5B6ADBAAFBF46841CBA725CDC533AB0",
+                      "sha256":  "8DA591321E8CD0689C080388E1C69673DB3A70C696B4AE76214D65DB798FA0E8",
                       "size":  3452928
                   }
               ],
-    "version":  "20261130060837"
+    "version":  "20261130061445"
 }
