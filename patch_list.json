@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-11-30 04:02:57",
+    "updated_at":  "2026-11-30 04:04:31",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -94,8 +94,8 @@
                   },
                   {
                       "path":  "pack/Property.eix",
-                      "sha256":  "BFFAF61E645991355BCCA14CD4D557CFDFD2D246DF75268EAB8A8CBF77627C59",
-                      "size":  61000
+                      "sha256":  "FB662539542D6FAC8CD3A1F890C4E8965C43A476F2F597B61887A28545E7B297",
+                      "size":  60984
                   },
                   {
                       "path":  "pack/metin2_patch_dragon_rock.epk",
@@ -239,7 +239,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "E264753453AC19196F4C61A46D6973751A5149EEC4906B7B4D3807F48CC259B0",
+                      "sha256":  "3413EAD7FEB381A7FCBF86E5589E170D6AB546E5F518DEE291C123B339FFC15B",
                       "size":  1815040
                   },
                   {
@@ -248,5 +248,5 @@
                       "size":  3447808
                   }
               ],
-    "version":  "20261130040257"
+    "version":  "20261130040431"
 }
