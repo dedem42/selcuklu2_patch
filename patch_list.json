@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-11-30 05:17:22",
+    "updated_at":  "2026-11-30 05:29:56",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -79,13 +79,13 @@
                   },
                   {
                       "path":  "pack/patch6.epk",
-                      "sha256":  "6BD1F01024DCBE3F2B5E39F55138900491DCDA6A52C5BAB22D3D0DB29D1D1D73",
-                      "size":  39096386
+                      "sha256":  "EBC228BB37CD49DDE687D51E2E4AAA8DCB65FE48C78E285C6DF0B8A6B0C7EBBC",
+                      "size":  41734329
                   },
                   {
                       "path":  "pack/patch6.eix",
-                      "sha256":  "8DE6DCA1CA8A893F95C6BC97872389725CDBE25EC746B020EF7694FC83E4B908",
-                      "size":  64448
+                      "sha256":  "6B2EB9E7B380FF1D705C5C5BF4341A17B3E7D982248DBE86003F46BA402B6A38",
+                      "size":  64608
                   },
                   {
                       "path":  "pack/Property.epk",
@@ -169,8 +169,8 @@
                   },
                   {
                       "path":  "pack/patches.slk",
-                      "sha256":  "6F3E4849EC5877BCED796A5685BA62DC7E771F648B60B4CF790F21FEE5D1793E",
-                      "size":  71548883
+                      "sha256":  "D9D284AC826C0F27756065C4C3C69BD5C576275691B18B69F06DA0741D88CBBF",
+                      "size":  74186978
                   },
                   {
                       "path":  "pack/icon.epk",
@@ -239,7 +239,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "17FFC9AD7363FAE9EE9CC3E06AA3353D6BA07269AC9B0056EDB76B25CD84E70A",
+                      "sha256":  "C2D800B931AA0A5F39ACBD30C35FAB251E1F21DC4D1524C1AF4FBD3FFB4C157C",
                       "size":  1815040
                   },
                   {
@@ -248,5 +248,5 @@
                       "size":  3447808
                   }
               ],
-    "version":  "20261130051722"
+    "version":  "20261130052956"
 }
