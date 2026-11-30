@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-11-30 05:45:44",
+    "updated_at":  "2026-11-30 05:50:14",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -79,13 +79,13 @@
                   },
                   {
                       "path":  "pack/patch6.epk",
-                      "sha256":  "BA58FDC55CB0DC4D98EA31E672667783EA2F13C552525B1063C7E3631F46FFD2",
-                      "size":  42605711
+                      "sha256":  "D7E33FF9DCF6F1EDC9EC442C1AFEFABEFAEB84265C74DF527A860026CEBE376C",
+                      "size":  42570390
                   },
                   {
                       "path":  "pack/patch6.eix",
-                      "sha256":  "92F15EBC82342F653C5CAB850208EFAEF07A0D2C0071F992F4505DB21A966EAB",
-                      "size":  64464
+                      "sha256":  "8290E2251DDEC4F6FF6D8B819753DCD3D50C5EBBACFB0040F16D3C1E747C6407",
+                      "size":  64480
                   },
                   {
                       "path":  "pack/Property.epk",
@@ -169,8 +169,8 @@
                   },
                   {
                       "path":  "pack/patches.slk",
-                      "sha256":  "64EE53248A63146366CEAA43C876A08015F06F1B8A9040299523E0F1685857DC",
-                      "size":  75058264
+                      "sha256":  "3383B73C6CF8A41F9C77287F63B8470C3946A19897C2A83AFA8A9617A5E728FA",
+                      "size":  75022911
                   },
                   {
                       "path":  "pack/icon.epk",
@@ -239,14 +239,14 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "ED1CB51E6729936BDADFF6395A7E378D3C82EDEA599DCD1FA204010FBB7FD02F",
+                      "sha256":  "370F41405D7F2F10B8BCFF087CD69A787AB63C514F719E4E997D6C43AD4BE706",
                       "size":  1815040
                   },
                   {
                       "path":  "Selcuklu2.bin",
-                      "sha256":  "D55E9576F419D4416651900004DBF7C54BF3F8153DB8C7C48AC33AE9EF77D07D",
+                      "sha256":  "3984C9C5F6F4DFD9EAEE8086B2D2D05A1B3155C9C7E3C4C692605BAE8CDC2DCE",
                       "size":  3452928
                   }
               ],
-    "version":  "20261130054544"
+    "version":  "20261130055014"
 }
