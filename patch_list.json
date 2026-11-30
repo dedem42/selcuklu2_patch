@@ -1,15 +1,15 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-11-30 06:22:29",
+    "updated_at":  "2026-11-30 06:29:24",
     "files":  [
                   {
                       "path":  "pack/root.epk",
-                      "sha256":  "A761D065C548940084340574101F91D08AC887CD99FB7F1F373F0546F8E23A2E",
-                      "size":  8635217
+                      "sha256":  "3004B5F3326D08B47F835E4233743262B03069BA26A39B1718BE4CA7FABC4D5D",
+                      "size":  8635297
                   },
                   {
                       "path":  "pack/root.eix",
-                      "sha256":  "4FC64E716D8DE5C96F9AD42AD879D6C2A00CD5F9A065876961983F4A34089B52",
+                      "sha256":  "1EF32E3B08716BFCC21585851EA8135037392DF2CD9B72F693F43E54BBD59DB8",
                       "size":  15128
                   },
                   {
@@ -149,8 +149,8 @@
                   },
                   {
                       "path":  "pack/root.slk",
-                      "sha256":  "3FFAD6E1D2DC57759B1C93CF5952FCCAC68BE4E95366EB1D452ED47ED3A443F1",
-                      "size":  8650365
+                      "sha256":  "C1FAEE8C8A981E72CE7A7FAE269227975E70AF99A97C263FF215F73FF216F2BF",
+                      "size":  8650445
                   },
                   {
                       "path":  "pack/locale_tr.slk",
@@ -239,14 +239,14 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "54FBBB55384A271D2591AF8A1D4AD7D25E718B625CAB4EC78352EDC41A1A1DAE",
+                      "sha256":  "DDEBEFD0E609823E33D89DF6E6AD03F2E4E20EC9A702D0094403BD8274C7B49E",
                       "size":  1815040
                   },
                   {
                       "path":  "Selcuklu2.bin",
-                      "sha256":  "3C83F538EFED0DD5EC425F1B56512D75AEDD6369E8064C40FC98783C5AAA5E54",
+                      "sha256":  "3F32270DD86F68BC02CA790E05DCAF89DB498D4ECAFC570D63C6DE4FDC21D643",
                       "size":  3453440
                   }
               ],
-    "version":  "20261130062229"
+    "version":  "20261130062924"
 }
