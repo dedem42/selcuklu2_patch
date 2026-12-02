@@ -1,16 +1,16 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-02 08:03:56",
+    "updated_at":  "2026-12-02 08:05:13",
     "files":  [
                   {
                       "path":  "pack/root.epk",
-                      "sha256":  "6199021659D77C5EBBF1C0BEA0B236FB0BDC8BC1CE1AE40D0A8676E2EDB6BF2D",
-                      "size":  8635281
+                      "sha256":  "DA90E015FEA2888B9CBE8653603BB061F9FC7DC4ABB454D4A3E458EC2FE8B43B",
+                      "size":  8635649
                   },
                   {
                       "path":  "pack/root.eix",
-                      "sha256":  "7159F2FDD3B5B70982E66B55855E0C5AEC6FE58913D2F8C493B5FC0F36CCD75A",
-                      "size":  15128
+                      "sha256":  "9203242D94F5085742323839FCADA8A77CF9BC88ECDDC470AB5879F4F178A106",
+                      "size":  15120
                   },
                   {
                       "path":  "pack/locale_tr.epk",
@@ -149,8 +149,8 @@
                   },
                   {
                       "path":  "pack/root.slk",
-                      "sha256":  "D69F288CCF4CE87D324BA8710B88332590731592181BBBE213A99B8BDD0594B3",
-                      "size":  8650429
+                      "sha256":  "6A4FB7F8B4BDAD8F380946820ADEDC481F514EC173191258E26F499D2EE52CDF",
+                      "size":  8650805
                   },
                   {
                       "path":  "pack/locale_tr.slk",
@@ -239,7 +239,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "098090AAFBD7D4429109B6CDBB737A6CD59F126AFEA0BE2DB12EC4AEF764A1A6",
+                      "sha256":  "9C3D2C8D4316BB40D2E8AA3E8FCB16DF84D5674A723472C3C8E37BC6E0451522",
                       "size":  1815040
                   },
                   {
@@ -248,5 +248,5 @@
                       "size":  3454464
                   }
               ],
-    "version":  "20261202080356"
+    "version":  "20261202080513"
 }
