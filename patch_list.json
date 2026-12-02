@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-02 07:42:20",
+    "updated_at":  "2026-12-02 08:00:55",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -239,14 +239,14 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "3780720C362A2E61BDD8CF50336C1CD3347C030B725B63369BBC41DFD240AB3B",
+                      "sha256":  "D041B519B83B270AEB90AAFA05C461390537E77A4EACCAE848DAAA81E9F53B83",
                       "size":  1815040
                   },
                   {
                       "path":  "Selcuklu2.bin",
-                      "sha256":  "6C39E8BC67352A979782C039B23DE656E1AACC9EF5A9612E2B917E39C51FAEE9",
-                      "size":  3453440
+                      "sha256":  "A7D3EA0136C31B6A52ACB8D59EBF8F0920E146D694FBDDF97FE93A116EBAEDA1",
+                      "size":  3454464
                   }
               ],
-    "version":  "20261202074220"
+    "version":  "20261202080055"
 }
