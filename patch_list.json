@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-02 06:45:49",
+    "updated_at":  "2026-12-02 06:55:46",
     "files":  [
                   {
                       "path":  "pack/root.epk",
@@ -14,12 +14,12 @@
                   },
                   {
                       "path":  "pack/locale_tr.epk",
-                      "sha256":  "2D4BB40535C2473CDAD10928D1116BCE3FB6F3895D54C9C40B29C2EB8DF3D723",
-                      "size":  32125968
+                      "sha256":  "9F409DA250BB400C838B5C50599693B8919F42DCBAED3D214B92B2EAA6CCD987",
+                      "size":  32126040
                   },
                   {
                       "path":  "pack/locale_tr.eix",
-                      "sha256":  "5EEDABE621F1086FD2C38DEF6593BBB94D0BFF9DF43F5F5893BF601363E9061E",
+                      "sha256":  "65E935CD73FD8E8FC1D6610A39FD76CAFAB23E1CA4088F47059C81E7E5D6F5E7",
                       "size":  28744
                   },
                   {
@@ -154,8 +154,8 @@
                   },
                   {
                       "path":  "pack/locale_tr.slk",
-                      "sha256":  "8256783E2F4486BDB8973A624F2C761548F069DBF5DCFE846F3EA26717EBAB20",
-                      "size":  32154732
+                      "sha256":  "21F600BE2026F181F80774DB9F70997EFE8A693265487141A5CC5E011126B806",
+                      "size":  32154796
                   },
                   {
                       "path":  "pack/icon.slk",
@@ -239,7 +239,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "A90900D1D75C916E36A4F09F122BD09ABA888110B67ADAF763F01484F79528E1",
+                      "sha256":  "4C2F7686FD3726BEF8436079A431CE2DE64D451C7CEF974F388932A35B62374C",
                       "size":  1815040
                   },
                   {
@@ -248,5 +248,5 @@
                       "size":  3453440
                   }
               ],
-    "version":  "20261202064549"
+    "version":  "20261202065546"
 }
