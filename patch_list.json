@@ -1,16 +1,16 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-04 06:49:37",
+    "updated_at":  "2026-12-04 07:33:34",
     "files":  [
                   {
                       "path":  "pack/root.epk",
-                      "sha256":  "3802D13A135E37BAFFCF7A724E277AB2ADBF407C9FC5A5F05509318B635EB94C",
-                      "size":  8640177
+                      "sha256":  "C40284D1F9C4C34DA96C504499250CAC1A97399574C25A8B7E040326836A27E3",
+                      "size":  8641681
                   },
                   {
                       "path":  "pack/root.eix",
-                      "sha256":  "557B771322AF0C617DEDAA97A7A52ED5742A37C20318BC3947BD8EE31EDDD50A",
-                      "size":  15152
+                      "sha256":  "5836D5AC119E22299905EAEEFD3264042AC3E81FF1222EA203EDA56FDBFCD11B",
+                      "size":  15160
                   },
                   {
                       "path":  "pack/locale_tr.epk",
@@ -149,8 +149,8 @@
                   },
                   {
                       "path":  "pack/root.slk",
-                      "sha256":  "BD570EB58DCBCB407A28A919CD4EB5900CC23614870875A6686D56A17F2BF7DA",
-                      "size":  8655365
+                      "sha256":  "E107DBC3C03B50F000A5F5375D5FF8EE9862BE3AE3FCD5D96FE78BFE35EC7EEE",
+                      "size":  8656861
                   },
                   {
                       "path":  "pack/locale_tr.slk",
@@ -234,13 +234,13 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "B7438FCECC93CB5F8A7EAD72C5ED705B41BEA9AA7872D0FAF3E59B5FA2AAB8B6",
-                      "size":  1818112
+                      "sha256":  "4684D6148DC22CA94812DDD180B5B576F80429B994241D182282A892EBFB320E",
+                      "size":  1819136
                   },
                   {
                       "path":  "Selcuklu2.bin",
-                      "sha256":  "2E44E517CCE5C3EF97E9D61905422ED8BBC65EEE18569A2360EC40AD6E07EBB2",
-                      "size":  3454976
+                      "sha256":  "ECA734F4DA59EF6AFF5732A9AB50B1E1F369D88A7879B37BE526136837870E31",
+                      "size":  3465216
                   },
                   {
                       "path":  "lib/__future__.pyc",
@@ -613,5 +613,5 @@
                       "size":  1806336
                   }
               ],
-    "version":  "20261204064937"
+    "version":  "20261204073334"
 }
