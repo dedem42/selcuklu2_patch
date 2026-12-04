@@ -1,16 +1,16 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-04 05:39:45",
+    "updated_at":  "2026-12-04 06:49:37",
     "files":  [
                   {
                       "path":  "pack/root.epk",
-                      "sha256":  "F4FA877E4233F4650FC042B730EC62D7B21F007E09C440CFE625C5D6D600BFD1",
-                      "size":  8639217
+                      "sha256":  "3802D13A135E37BAFFCF7A724E277AB2ADBF407C9FC5A5F05509318B635EB94C",
+                      "size":  8640177
                   },
                   {
                       "path":  "pack/root.eix",
-                      "sha256":  "EFA99EC91D8637B60BF9DCBFAD7996B6B930B498FBBFB2E4CE31E458F2E00752",
-                      "size":  15160
+                      "sha256":  "557B771322AF0C617DEDAA97A7A52ED5742A37C20318BC3947BD8EE31EDDD50A",
+                      "size":  15152
                   },
                   {
                       "path":  "pack/locale_tr.epk",
@@ -149,8 +149,8 @@
                   },
                   {
                       "path":  "pack/root.slk",
-                      "sha256":  "353CA3AF17F504650A893B82DAF4C02AEDC2705B84B2C0A7A0BC23FD8BD1B9BF",
-                      "size":  8654405
+                      "sha256":  "BD570EB58DCBCB407A28A919CD4EB5900CC23614870875A6686D56A17F2BF7DA",
+                      "size":  8655365
                   },
                   {
                       "path":  "pack/locale_tr.slk",
@@ -233,20 +233,385 @@
                       "size":  4140
                   },
                   {
+                      "path":  "Selcuklu2.exe",
+                      "sha256":  "B7438FCECC93CB5F8A7EAD72C5ED705B41BEA9AA7872D0FAF3E59B5FA2AAB8B6",
+                      "size":  1818112
+                  },
+                  {
+                      "path":  "Selcuklu2.bin",
+                      "sha256":  "2E44E517CCE5C3EF97E9D61905422ED8BBC65EEE18569A2360EC40AD6E07EBB2",
+                      "size":  3454976
+                  },
+                  {
+                      "path":  "lib/__future__.pyc",
+                      "sha256":  "3042473D866DF8F8A2D884614CBF62229EF8D67BDE5803A8241399DC9C4F7F70",
+                      "size":  4431
+                  },
+                  {
+                      "path":  "lib/_abcoll.pyc",
+                      "sha256":  "52202D64FA5AD3CA2588F2F6EB0CC4718EBC35CF0DD7EDA7025A1E0AF6B6C9B6",
+                      "size":  22339
+                  },
+                  {
+                      "path":  "lib/_locale.pyc",
+                      "sha256":  "5F0061C4B8137E4BA0C5188B07043A4B792697C392F5FDF92D39E7CEF09B0525",
+                      "size":  49841
+                  },
+                  {
+                      "path":  "lib/_weakrefset.pyc",
+                      "sha256":  "86734CBF0B8B5BAFC91005986DFEDF89FE7815695D232EEEF6701610D836E5E9",
+                      "size":  10490
+                  },
+                  {
+                      "path":  "lib/abc.pyc",
+                      "sha256":  "5A9222E86EB3D42FEE6CD92079C8AE65FED2D5477C08A709E49BE292E47E342A",
+                      "size":  6187
+                  },
+                  {
+                      "path":  "lib/bisect.pyc",
+                      "sha256":  "BC27E120A3049637FDABA8F79386E68190730920EA74048A876447689641660B",
+                      "size":  3236
+                  },
+                  {
+                      "path":  "lib/codecs.pyc",
+                      "sha256":  "D57BF1E54615EB64AFD6E0A453AE7B9A251A16F941F240CFF74D5E174F690D30",
+                      "size":  36978
+                  },
+                  {
+                      "path":  "lib/collections.pyc",
+                      "sha256":  "2C8211455F593DC07CEB30E3FC3C445B4B18DAE517EE089B9E27997B315F8AB4",
+                      "size":  26172
+                  },
+                  {
+                      "path":  "lib/copy.pyc",
+                      "sha256":  "E35E587A99F460FD698EC01FBF957D785019070D410BBF2847DE2641E7A543A4",
+                      "size":  13208
+                  },
+                  {
+                      "path":  "lib/copy_reg.pyc",
+                      "sha256":  "0BF42005C64708F6C8102B56B08BA112278224869223F38FA9954BBD04827728",
+                      "size":  5157
+                  },
+                  {
+                      "path":  "lib/encodings/__init__.pyc",
+                      "sha256":  "A50A767F3F1C400558E09890CFC225BDD4360D771B50EFAD559127DAD3F7B87E",
+                      "size":  4510
+                  },
+                  {
+                      "path":  "lib/encodings/aliases.pyc",
+                      "sha256":  "63F58FC37FC6E1B9634AA743FDE9DA8D9E92F05DC4FE57252840B4F49F164140",
+                      "size":  8803
+                  },
+                  {
+                      "path":  "lib/encodings/cp949.pyc",
+                      "sha256":  "23A92D47E74512B4D30DA65BD411E58DEB93C3199959906F58F4253147DD1E19",
+                      "size":  2009
+                  },
+                  {
+                      "path":  "lib/fnmatch.pyc",
+                      "sha256":  "BCD17F74056999CE3778AF4A36A89CCF70903437871EE02870DFB22357C4CE51",
+                      "size":  3732
+                  },
+                  {
+                      "path":  "lib/functools.pyc",
+                      "sha256":  "74E249768618E0AABED2E92D54517CD3E414A9AA3DF031E5170FA4B612BDC688",
+                      "size":  6193
+                  },
+                  {
+                      "path":  "lib/genericpath.pyc",
+                      "sha256":  "70F7CAA900F4EC3C74881BB9312B02CB0C5C56D80C521A64FBF7A42699DBD5E2",
+                      "size":  3303
+                  },
+                  {
+                      "path":  "lib/hashlib.pyc",
+                      "sha256":  "795EAA094ED8478FEB37481FCC8B72C438E1FAB63370B136CBB13D27DDD5F11F",
+                      "size":  6864
+                  },
+                  {
+                      "path":  "lib/heapq.pyc",
+                      "sha256":  "DE60DCFF2C97C2BFEB86C39BB97FBBD536BB4245A8BB5739935D16E9B8F53952",
+                      "size":  13896
+                  },
+                  {
+                      "path":  "lib/json/__init__.pyc",
+                      "sha256":  "BAF4EA599827B1314530374A14FF35A67766B6954FC8F524E05B193431B7493D",
+                      "size":  13901
+                  },
+                  {
+                      "path":  "lib/json/decoder.pyc",
+                      "sha256":  "F0E5EFC800F3F3FD0E617CEC57B9890B525C35F1096DEF4343A15AEBB4A4BDAC",
+                      "size":  11900
+                  },
+                  {
+                      "path":  "lib/json/encoder.pyc",
+                      "sha256":  "17277010A7A0884EDC306991463F1327D0E6DFE5A596DE7E05719E95F90A7096",
+                      "size":  13636
+                  },
+                  {
+                      "path":  "lib/json/scanner.pyc",
+                      "sha256":  "E0382C060B70C040FAAB7612D91302B6BF2A1B142B127FC1090375B134CCF32D",
+                      "size":  2214
+                  },
+                  {
+                      "path":  "lib/keyword.pyc",
+                      "sha256":  "DAC545D280B1CC7240E4327C4A5FEBD2BC4886B9C09D5640EEEBDA12EC5CFE68",
+                      "size":  2169
+                  },
+                  {
+                      "path":  "lib/linecache.pyc",
+                      "sha256":  "DB7DEED3BB26597DBD751FBA0CB1880406A9BAC8B31B3505C652A03E37B46CDE",
+                      "size":  3235
+                  },
+                  {
+                      "path":  "lib/locale.pyc",
+                      "sha256":  "5F0061C4B8137E4BA0C5188B07043A4B792697C392F5FDF92D39E7CEF09B0525",
+                      "size":  49841
+                  },
+                  {
+                      "path":  "lib/ntpath.pyc",
+                      "sha256":  "C6A17056EE50BD7763A408AC5231BDEA137D49CE0794249B267F9B865BB3A49A",
+                      "size":  11961
+                  },
+                  {
+                      "path":  "lib/os.pyc",
+                      "sha256":  "8476AE5C786ABDD821880B0CB92D1A98828BECB15A3C44DECA07F7A402D9DE20",
+                      "size":  25769
+                  },
+                  {
+                      "path":  "lib/pyexpat.pyd",
+                      "sha256":  "0A80774A08E3387EC4DC7014A58BF7535DACE4D58BCB8DBB7A3596048CB66564",
+                      "size":  127488
+                  },
+                  {
                       "path":  "lib/random.pyc",
                       "sha256":  "18180E04DE4D5B735637CFC6621ED72A16C2C7D779CE58DD074AB141ED0D1ED4",
                       "size":  25491
                   },
                   {
-                      "path":  "Selcuklu2.exe",
-                      "sha256":  "321B76D973CE65595CBCDA0C8FCC33A1F82A751659DFE65882BFF22F366B51FD",
-                      "size":  1815040
+                      "path":  "lib/re.pyc",
+                      "sha256":  "0DFA9FD2EF9AEBAB90E52AFE651F0A8E2947E121174D630B71401257DCD70E7C",
+                      "size":  13178
                   },
                   {
-                      "path":  "Selcuklu2.bin",
-                      "sha256":  "A7D3EA0136C31B6A52ACB8D59EBF8F0920E146D694FBDDF97FE93A116EBAEDA1",
-                      "size":  3454464
+                      "path":  "lib/shutil.pyc",
+                      "sha256":  "AEE752B24888081D26E841B5B1A51A55B7936D66FBA630349DD5193E47A1C7BA",
+                      "size":  19273
+                  },
+                  {
+                      "path":  "lib/site.pyc",
+                      "sha256":  "9AEF6AFC0EA46DD1BE852B364CE9421D25C16ED494E9D6B0CA69910FEDFDBAFB",
+                      "size":  20019
+                  },
+                  {
+                      "path":  "lib/sre_compile.pyc",
+                      "sha256":  "1FB2101B40275943386CF985955F265043053053E7C0F0A0448C3210FA8D1206",
+                      "size":  11107
+                  },
+                  {
+                      "path":  "lib/sre_constants.pyc",
+                      "sha256":  "99E350E7E2816E443E7B190849F06CE72D4AF41A47B81336427483E7D1F2DB0E",
+                      "size":  6108
+                  },
+                  {
+                      "path":  "lib/sre_parse.pyc",
+                      "sha256":  "511693341644E9AE8F7FA0047419EEFF95FBFC8D5189BC25758E66D4E6553BA8",
+                      "size":  19244
+                  },
+                  {
+                      "path":  "lib/stat.pyc",
+                      "sha256":  "DD65249B3D3C27CEBC8E23A1AA7AD552F1B4AE45261513AAFC1BD10113484406",
+                      "size":  2791
+                  },
+                  {
+                      "path":  "lib/string.pyc",
+                      "sha256":  "D51D56275BA868E5C612C96E6D1EB1E9D48301551D553699EFB13BA2C661C1EC",
+                      "size":  19656
+                  },
+                  {
+                      "path":  "lib/struct.pyc",
+                      "sha256":  "8A101952A2620B03FD35338F2417395D96B7936449BC6448C7872CAA3FE3DE82",
+                      "size":  234
+                  },
+                  {
+                      "path":  "lib/sysconfig.pyc",
+                      "sha256":  "D9163DE4614D607611C089E154290B126ECC2D7CE1C6AFC6982CCF173E90CA20",
+                      "size":  17571
+                  },
+                  {
+                      "path":  "lib/traceback.pyc",
+                      "sha256":  "20C67F60A4ED776D6CF8D8A6A62CDDB25C7BD09D33A8630BA87DB8E558704D5A",
+                      "size":  11703
+                  },
+                  {
+                      "path":  "lib/types.pyc",
+                      "sha256":  "6878433ABB04CC1954D0FB413A99F65FE8D7569E4ED1DD24826DE096930633DA",
+                      "size":  2530
+                  },
+                  {
+                      "path":  "lib/UserDict.pyc",
+                      "sha256":  "D9C2B0AEF0E04730AE42B57C56AD6422DF1B33CEB80DBAB43722F4819F17BF22",
+                      "size":  9000
+                  },
+                  {
+                      "path":  "lib/warnings.pyc",
+                      "sha256":  "EBBCBBA314027FF6DCF9B046FE7A795F2DF258DA0538EC968DA5710D6EB08988",
+                      "size":  13232
+                  },
+                  {
+                      "path":  "lib/weakref.pyc",
+                      "sha256":  "49529D82159BCDFDBADBD6C4AD5C33996C21EADE59F7708072AA6AD8152548A8",
+                      "size":  16037
+                  },
+                  {
+                      "path":  "lib/xml/__init__.pyc",
+                      "sha256":  "6322B338731A28EBD834F38177873654F20E64860192314FE6C9F2345189DAED",
+                      "size":  1117
+                  },
+                  {
+                      "path":  "lib/xml/dom/__init__.pyc",
+                      "sha256":  "A8D22C23DD035F29542B342F0D80DC7E3E0877B2F0D09897A22A473D8180B597",
+                      "size":  7337
+                  },
+                  {
+                      "path":  "lib/xml/dom/domreg.pyc",
+                      "sha256":  "8664FBC299B901E49D3197DC3176C2857A6690F6B13129F5692E5238672F3AB8",
+                      "size":  3506
+                  },
+                  {
+                      "path":  "lib/xml/dom/expatbuilder.pyc",
+                      "sha256":  "3F6F7568A0936F645AC3993BCBCAB1DE8440F93A57B3A7C1FDD3419FEE0F8C27",
+                      "size":  36698
+                  },
+                  {
+                      "path":  "lib/xml/dom/minicompat.pyc",
+                      "sha256":  "F094EA49233AFFF76E9C255C4EF813D4B896CA5972852E508FCE7177E613C0D3",
+                      "size":  4144
+                  },
+                  {
+                      "path":  "lib/xml/dom/minidom.pyc",
+                      "sha256":  "78C62D47C137F7B0239D8EBFA89F5C8319BF250065029D100550E5A1FABF319F",
+                      "size":  74704
+                  },
+                  {
+                      "path":  "lib/xml/dom/minidomer.pyc",
+                      "sha256":  "3D41B8BE9DB01DE09E01D435DA99F7F7FAEE1AA1CB3624E0F7D47C2462018DA3",
+                      "size":  73
+                  },
+                  {
+                      "path":  "lib/xml/dom/nodefilter.pyc",
+                      "sha256":  "CB1CF46466B7BD39930DDFE181A06DC24A60646B1441536B985BE25D7FBADB6C",
+                      "size":  1243
+                  },
+                  {
+                      "path":  "lib/xml/dom/xmlbuilder.pyc",
+                      "sha256":  "4667EB70A25B204C13C1038C84FD2B630322D2B5C819FC70E5E90118D0A03E20",
+                      "size":  18659
+                  },
+                  {
+                      "path":  "lib/xml/parsers/__init__.pyc",
+                      "sha256":  "D0A9DC8C3DDF784EAFAAEA0239B709199353106301D7937916E709EA5FD2F2CC",
+                      "size":  353
+                  },
+                  {
+                      "path":  "lib/xml/parsers/expat.pyc",
+                      "sha256":  "24768AC93AE6AE4954E65973BDFE98E4248E477FA863CF9A2826FA7F97B916E8",
+                      "size":  326
+                  },
+                  {
+                      "path":  "lib/xml/parsers/invers.pyc",
+                      "sha256":  "7BCB8313223A49CF17222788EE5A5A5CC9C82E77ED0655BF5DD66BF9ADBE226C",
+                      "size":  16
+                  },
+                  {
+                      "path":  "miles/mss32.dll",
+                      "sha256":  "441B290E7DC6334EB5023CD9B7937739298FDD66C104D4C96E5EDCF642AE912D",
+                      "size":  349696
+                  },
+                  {
+                      "path":  "miles/mssa3d.m3d",
+                      "sha256":  "41CCD5E30475EF7B40E68AA8C5C0CE18E804179FCAA77BA42E6FFA4F438D9A24",
+                      "size":  83456
+                  },
+                  {
+                      "path":  "miles/mssds3d.m3d",
+                      "sha256":  "A2926F4E2A094A99508C05ADAF86C5710AD3CFF8BBCF247821FEB0E6977F547C",
+                      "size":  70656
+                  },
+                  {
+                      "path":  "miles/mssdsp.flt",
+                      "sha256":  "E035DB7C2A4A2378156F096A1450FAEC425FD8B89BFFB886F68C655480BFFF52",
+                      "size":  93696
+                  },
+                  {
+                      "path":  "miles/mssdx7.m3d",
+                      "sha256":  "E6C928729DB1D7C62D684962F4ECFD6BB039504897AF53B72B2A66D32F1BC6B0",
+                      "size":  80896
+                  },
+                  {
+                      "path":  "miles/msseax.m3d",
+                      "sha256":  "62E0E34435B9705EEDC73660E64564138D8276DCF7B08DFBAAC05C592B67E6D3",
+                      "size":  103424
+                  },
+                  {
+                      "path":  "miles/mssmp3.asi",
+                      "sha256":  "121BE91FD21C80396CB5CC46C245D9B3F67A26F8CEC4D0EBD03F17CD13508B0D",
+                      "size":  125952
+                  },
+                  {
+                      "path":  "miles/mssrsx.m3d",
+                      "sha256":  "F983C72977F19FB7BDFEAEC4DB1EE1E169A18CC58499452A5BAB9FA2447F68CE",
+                      "size":  354816
+                  },
+                  {
+                      "path":  "miles/msssoft.m3d",
+                      "sha256":  "5DCBF188C30AE1AC6A3D5B7FAC4A25E831C9A495683B044F5141C4BDBC83F607",
+                      "size":  67072
+                  },
+                  {
+                      "path":  "miles/mssvoice.asi",
+                      "sha256":  "72BAC1B0D0D3BFCC235A74C06C3FC62043F197A2BD8EBCF8A89652D78F23157B",
+                      "size":  197120
+                  },
+                  {
+                      "path":  "d3dcompiler_43.dll",
+                      "sha256":  "2F23182EC6F4889397AC4BF03D62536136C5BDBA825C7D2C4EF08C827F3A8A1C",
+                      "size":  2106216
+                  },
+                  {
+                      "path":  "d3dx9_43.dll",
+                      "sha256":  "0B28546BE22C71834501F7D7185EDE5D79742457331C7EE09EFC14490DD64F5F",
+                      "size":  1998168
+                  },
+                  {
+                      "path":  "devil.dll",
+                      "sha256":  "9792DF088F4301012BB024979AA9B10DC1C40A3E2E801BB47FF2741AF5D6A066",
+                      "size":  269312
+                  },
+                  {
+                      "path":  "granny2.dll",
+                      "sha256":  "331CD57EBED7E69C8688CC59EEFA7CAE926D0A3637BE7ADEE9EDA0202223BAC7",
+                      "size":  505344
+                  },
+                  {
+                      "path":  "msvcp60.dll",
+                      "sha256":  "F1FD0F1A54F196B19A6F21044092C89C02353DAD173C236D80F6474CB8A7EA7F",
+                      "size":  401462
+                  },
+                  {
+                      "path":  "mss32.dll",
+                      "sha256":  "441B290E7DC6334EB5023CD9B7937739298FDD66C104D4C96E5EDCF642AE912D",
+                      "size":  349696
+                  },
+                  {
+                      "path":  "python27.dll",
+                      "sha256":  "D36B903CEA2BF34F8580C7A45C16D6134B5EA058F328D66DCEB3355F034A14BB",
+                      "size":  2436608
+                  },
+                  {
+                      "path":  "speedtreert.dll",
+                      "sha256":  "DDBA9B9B427D541EBC0BF1221FFFC5D56A85D7B8EE0DFE6370A83A133DA6967B",
+                      "size":  1806336
                   }
               ],
-    "version":  "20261204053945"
+    "version":  "20261204064937"
 }
