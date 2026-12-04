@@ -154,8 +154,8 @@
                   },
                   {
                       "path":  "pack/locale_tr.slk",
-                      "sha256":  "3A98EED81C912B8DB09B5BF1A7307E28C7512D2522D68D6AE455950B94A0A99F",
-                      "size":  32154755
+                      "sha256":  "793D1F4AB0BA97C33EED66D572649192290E823525BA85129D711979FD2CDC6F",
+                      "size":  32154380
                   },
                   {
                       "path":  "pack/icon.slk",
@@ -169,8 +169,8 @@
                   },
                   {
                       "path":  "pack/patches.slk",
-                      "sha256":  "27FF74C9B5AF2741EB7F892A22AF2D331B0FDCE2748B4E5B0C4874E77D15D08F",
-                      "size":  71548050
+                      "sha256":  "DAC3DE4EEF073420CC154D7243A9733955D1A5C9C8018F99001A13658DA6927F",
+                      "size":  75041080
                   },
                   {
                       "path":  "pack/icon.epk",
