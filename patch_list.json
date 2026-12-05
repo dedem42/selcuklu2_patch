@@ -1,16 +1,16 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-04 23:30:37",
+    "updated_at":  "2026-12-05 06:13:34",
     "files":  [
                   {
                       "path":  "pack/root.epk",
-                      "sha256":  "A276DF9114BBE6B28B99B45F6B96E25B407262CBCC308EF42ED3FF0008EEFAD2",
-                      "size":  8643585
+                      "sha256":  "FC73D9A919240B615EC8EF59699B13A8C72B4ABC8B75E8391F87D2CBAC9455E0",
+                      "size":  8643761
                   },
                   {
                       "path":  "pack/root.eix",
-                      "sha256":  "D7D26E9E349F9C149BCC7ACEB8D94837191B5BB7B62711AA776ED0D4F36E142C",
-                      "size":  15144
+                      "sha256":  "26C50817AC141389CC14239EE57E74F5C25B03BC903098DB1497A0C1CEE5E67F",
+                      "size":  15160
                   },
                   {
                       "path":  "pack/locale_tr.epk",
@@ -149,8 +149,8 @@
                   },
                   {
                       "path":  "pack/root.slk",
-                      "sha256":  "E555C4A41DEB45E0CCF616ED0A3B8AA6EC7F11152D317779486A71FAD6BE01D2",
-                      "size":  8658749
+                      "sha256":  "7CEE46D650AE27083CA61D1A4199D95A5B585BD9F873C72957911B06932ED6D6",
+                      "size":  8658949
                   },
                   {
                       "path":  "pack/locale_tr.slk",
@@ -234,7 +234,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "05F6C487631B36AD03B06D3BCC6C51804BF21227508085A64A9DC72B2A17C436",
+                      "sha256":  "6E39D946A9EC6A310C478F9533239336507C1C63251E0EC27A18203B6E2D3DAC",
                       "size":  1819136
                   },
                   {
@@ -613,5 +613,5 @@
                       "size":  1806336
                   }
               ],
-    "version":  "20261204233037"
+    "version":  "20261205061334"
 }
