@@ -1,166 +1,21 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-05 06:13:34",
+    "updated_at":  "2026-12-08 09:38:58",
     "files":  [
                   {
-                      "path":  "pack/root.epk",
-                      "sha256":  "FC73D9A919240B615EC8EF59699B13A8C72B4ABC8B75E8391F87D2CBAC9455E0",
-                      "size":  8643761
-                  },
-                  {
-                      "path":  "pack/root.eix",
-                      "sha256":  "26C50817AC141389CC14239EE57E74F5C25B03BC903098DB1497A0C1CEE5E67F",
-                      "size":  15160
-                  },
-                  {
-                      "path":  "pack/locale_tr.epk",
-                      "sha256":  "F479FA7ECFE770722EC5E16049B97F950F51EF063E420968E73D827CBF5FD9CA",
-                      "size":  32125616
-                  },
-                  {
-                      "path":  "pack/locale_tr.eix",
-                      "sha256":  "F68E7456953E417CFEB5D1BDA6A83250FAE2647A9103E2E70E33AA3E80FECB63",
-                      "size":  28736
-                  },
-                  {
-                      "path":  "pack/uiscript.epk",
-                      "sha256":  "C56854CB23AF89C75EA903A2410E32835B188F1BB9BDD13BCA81A98F81D93936",
-                      "size":  372991
-                  },
-                  {
-                      "path":  "pack/uiscript.eix",
-                      "sha256":  "D9534856723329DCB0108B862F2B61D2755E7F6FE3AD002A15107927A3FBC37C",
-                      "size":  5112
-                  },
-                  {
-                      "path":  "pack/pc.eix",
-                      "sha256":  "56B43A3096578CB819EAC1F0F5E003CED7B2CB3109C983EE3B9CAD89FCEFB123",
-                      "size":  88568
-                  },
-                  {
-                      "path":  "pack/pc2.eix",
-                      "sha256":  "F603BD4D04A8E24E5ED68B72B0036467BB98FD54F5D9AC81CE599E73E942187D",
-                      "size":  55968
-                  },
-                  {
-                      "path":  "pack/effect.epk",
-                      "sha256":  "70FD3418A4CCA816BC7DBEBA163192BCD5EA65A1C17C17460ACB9CF3BD7FB6A4",
-                      "size":  4878977
-                  },
-                  {
-                      "path":  "pack/effect.eix",
-                      "sha256":  "33A21F23381B5581A7438F501C58BCFA739F81DB570090F98994AB0D91F143D7",
-                      "size":  28304
-                  },
-                  {
-                      "path":  "pack/etc.epk",
-                      "sha256":  "62D50AEDA44B0E0C286385FD52A9BC3003CCAE9F0D1576FA5B8AD437336A783E",
-                      "size":  46480331
-                  },
-                  {
-                      "path":  "pack/etc.eix",
-                      "sha256":  "0A760DBBAA505F0EA4166B82D7B11CF5FF936459939DFAAEC8924DFF7EF0DB15",
-                      "size":  111296
-                  },
-                  {
-                      "path":  "pack/Index",
-                      "sha256":  "6053CEA532E7779F77425AE29FC40F942C52F9A680DFF4B1D28D19DDB6EE4991",
-                      "size":  3911
-                  },
-                  {
-                      "path":  "pack/offlineshop.epk",
-                      "sha256":  "77C7E59B42C267461A5169E1DBB3FD7E8591E141BEAF448286DD21736DD5BB02",
-                      "size":  680134
-                  },
-                  {
-                      "path":  "pack/offlineshop.eix",
-                      "sha256":  "C707CDB5EC5480EBE20B5C1F66A5C42D274475B20A877057C0A5A4B3953C9CC9",
-                      "size":  5736
-                  },
-                  {
-                      "path":  "pack/patch6.epk",
-                      "sha256":  "C3857996A4A8C0F028C532A4493F0C92825534CFE3173A85DE4A75CA47132989",
-                      "size":  42588119
-                  },
-                  {
-                      "path":  "pack/patch6.eix",
-                      "sha256":  "2F1F7A71D9D32CD98AD71F3E0F7A1A05C00EF1C4C8F7D7C2AE9948DA6386C168",
-                      "size":  64896
-                  },
-                  {
-                      "path":  "pack/Property.epk",
-                      "sha256":  "9D94F695164B37DFE905C8185444B8CB1EB6705838980332A1DBD799D5E36BDE",
-                      "size":  2747481
-                  },
-                  {
-                      "path":  "pack/Property.eix",
-                      "sha256":  "FB662539542D6FAC8CD3A1F890C4E8965C43A476F2F597B61887A28545E7B297",
-                      "size":  60984
-                  },
-                  {
-                      "path":  "pack/metin2_patch_dragon_rock.epk",
-                      "sha256":  "482FB43DAE6212A9ECDDF9D3B316B1384DBEBA69E4E104C7996A25646F648EC8",
-                      "size":  25187151
-                  },
-                  {
-                      "path":  "pack/metin2_patch_dragon_rock.eix",
-                      "sha256":  "B47C16568777195C22BA8A4D1D922684B4121A7001062F72303301E5149B7C48",
-                      "size":  45352
-                  },
-                  {
-                      "path":  "pack/OutdoorA1.epk",
-                      "sha256":  "2CA1A8C943EE78BAFE0DBFC596838B2FBD572F873B9F2726BA1EF426ABC421AD",
-                      "size":  2043185
-                  },
-                  {
-                      "path":  "pack/OutdoorA1.eix",
-                      "sha256":  "D96E365D0BA5E819973C336BB0E8017E259D9F3A74FC9988B4FFF1B76705C856",
-                      "size":  5856
-                  },
-                  {
-                      "path":  "pack/OutdoorB1.epk",
-                      "sha256":  "32ECFC24CA424CDCBCB985E9624608AA3376150C0B3416C8C05A401CDA5182BF",
-                      "size":  2418739
-                  },
-                  {
-                      "path":  "pack/OutdoorB1.eix",
-                      "sha256":  "CA8DE9288864C3473CA54651D4B251160A854A4959A1C31B530DE121587FDB9B",
-                      "size":  6528
-                  },
-                  {
-                      "path":  "pack/OutdoorC1.epk",
-                      "sha256":  "58D90D2AFE7C74A4B22E13CC18172F256E88AA8D0760711E7574E5C3F68D47C9",
-                      "size":  1609622
-                  },
-                  {
-                      "path":  "pack/OutdoorC1.eix",
-                      "sha256":  "35C467C5FC941EDE85B11C55D90363E3CCC77F769B7F4F32DDE41AE1AA2EDBCB",
-                      "size":  5800
-                  },
-                  {
-                      "path":  "pack/outdoorgmguildbuild.epk",
-                      "sha256":  "B1C4A7D1DC89CF464C7553130BAF958D4BC4AF204F04678558407D20E05AB0EF",
-                      "size":  4935
-                  },
-                  {
-                      "path":  "pack/outdoorgmguildbuild.eix",
-                      "sha256":  "39D9AB1C4D4AEE61FE6AB6A704D1324B814869AF590FFCCBAD672C176B27CBF6",
-                      "size":  576
-                  },
-                  {
                       "path":  "pack/root.slk",
-                      "sha256":  "7CEE46D650AE27083CA61D1A4199D95A5B585BD9F873C72957911B06932ED6D6",
-                      "size":  8658949
+                      "sha256":  "F1325AE63A96F079CF818D956CFEFF5058000C49C2FE3372FCC9B6E2B1D5A88F",
+                      "size":  8659165
                   },
                   {
                       "path":  "pack/locale_tr.slk",
-                      "sha256":  "793D1F4AB0BA97C33EED66D572649192290E823525BA85129D711979FD2CDC6F",
-                      "size":  32154380
+                      "sha256":  "393F634900207B429D5D95B1F13E7F48896884C42FC5A91497851C4237630037",
+                      "size":  32155452
                   },
                   {
                       "path":  "pack/icon.slk",
-                      "sha256":  "A3C537DAE1C49F6541F701621771798AA6E8FEF455BDE08F17ADF379085B846F",
-                      "size":  9673436
+                      "sha256":  "D7855EDB4DEBE383233203E00F5DF00AAB20809DD4DED40FDC538EDF917C43D2",
+                      "size":  9724594
                   },
                   {
                       "path":  "pack/property.slk",
@@ -169,28 +24,8 @@
                   },
                   {
                       "path":  "pack/patches.slk",
-                      "sha256":  "DAC3DE4EEF073420CC154D7243A9733955D1A5C9C8018F99001A13658DA6927F",
-                      "size":  75041080
-                  },
-                  {
-                      "path":  "pack/icon.epk",
-                      "sha256":  "FBA8A70D73A319AC43B39F68DF73E44A720470002AC1D6EEE2EB30973EC53640",
-                      "size":  9589656
-                  },
-                  {
-                      "path":  "pack/icon.eix",
-                      "sha256":  "2A70746ABFBB1D4926D6C12AB2ED3F21442CB622E61E7A3191261A0154BFA2CE",
-                      "size":  83760
-                  },
-                  {
-                      "path":  "pack/season1.epk",
-                      "sha256":  "B94737621E8E7366909C745BDDF7E9410BC17741E436C197E7F94E807968E4D4",
-                      "size":  62984931
-                  },
-                  {
-                      "path":  "pack/season1.eix",
-                      "sha256":  "CFCBF3C75267F6D10BF097B3993D8D2B6CEEB265D53D35A810668A7D65F6B2B7",
-                      "size":  128088
+                      "sha256":  "31DDEED6FF039B8D3AE84DC31BC0E9602E46FFB71804C0DBA1ADEF8C3BF51789",
+                      "size":  75117804
                   },
                   {
                       "path":  "icon/item/72350.tga",
@@ -234,13 +69,13 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "6E39D946A9EC6A310C478F9533239336507C1C63251E0EC27A18203B6E2D3DAC",
+                      "sha256":  "959A1F0E77FE4D54112ED717763E45F014FBD07132C80DC5CA1FBE9A0A7EF7D2",
                       "size":  1819136
                   },
                   {
                       "path":  "Selcuklu2.bin",
-                      "sha256":  "ECA734F4DA59EF6AFF5732A9AB50B1E1F369D88A7879B37BE526136837870E31",
-                      "size":  3465216
+                      "sha256":  "7A4E4479002D06A69D907F7AFCB90A9E60DD3580D75F2EDEFF7F3C73649F1982",
+                      "size":  3467776
                   },
                   {
                       "path":  "lib/__future__.pyc",
@@ -613,5 +448,5 @@
                       "size":  1806336
                   }
               ],
-    "version":  "20261205061334"
+    "version":  "20261208093858"
 }
