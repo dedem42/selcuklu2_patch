@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-15 19:10:57",
+    "updated_at":  "2026-12-16 06:24:32",
     "files":  [
                   {
                       "path":  "pack/root.slk",
@@ -69,7 +69,7 @@
                   },
                   {
                       "path":  "Selcuklu2.exe",
-                      "sha256":  "D8188078EF458ABFBF09182B5ED84C4A38B68D6F5019AE42131DF7D374E57B72",
+                      "sha256":  "36BCA2AA2E351C8431ECA6C026BA09E269418BB1782BC360052EF519A1FE9616",
                       "size":  1821696
                   },
                   {
@@ -446,7 +446,62 @@
                       "path":  "speedtreert.dll",
                       "sha256":  "DDBA9B9B427D541EBC0BF1221FFFC5D56A85D7B8EE0DFE6370A83A133DA6967B",
                       "size":  1806336
+                  },
+                  {
+                      "path":  "svside/0.jpg",
+                      "sha256":  "F0FA9195F1395CF63CF9DC862EF17A1AC07DD18DEA3647DB2A171A700D141BCF",
+                      "size":  859
+                  },
+                  {
+                      "path":  "svside/1.jpg",
+                      "sha256":  "BA167E24E892210507584DA1B5307A8C35B4BD5FE1ECF914C8F952B96CF85921",
+                      "size":  810
+                  },
+                  {
+                      "path":  "svside/2.jpg",
+                      "sha256":  "DC692981BD2E099717E741B0C8A6FFD128AD7FDECFAF14DE591456B3DCC01B98",
+                      "size":  862
+                  },
+                  {
+                      "path":  "svside/3.jpg",
+                      "sha256":  "3F6BE0AA146FCA0617771E4E16DEB86A95E69BF52863753575B2C2423632EB86",
+                      "size":  863
+                  },
+                  {
+                      "path":  "svside/4.jpg",
+                      "sha256":  "B1016862FD565ED0459FCAAB484944766BF265B5C09438DE0D4C3443FB07A453",
+                      "size":  850
+                  },
+                  {
+                      "path":  "svside/5.jpg",
+                      "sha256":  "AE5C5AA44D4C9F6FD68336F0DC9F6749054AC06A6B30094B05E1DA6982BD922C",
+                      "size":  862
+                  },
+                  {
+                      "path":  "svside/6.jpg",
+                      "sha256":  "89506E9BD52FB6CE75657935467DBBC2AD25C0EE8ADD8EB1C98FC5D88CB9EA51",
+                      "size":  856
+                  },
+                  {
+                      "path":  "svside/7.jpg",
+                      "sha256":  "798B698F9123BF6807897CDD9D888B619CF8FA2BA10D229CD3E5A12222B0089A",
+                      "size":  823
+                  },
+                  {
+                      "path":  "svside/8.jpg",
+                      "sha256":  "16D4ECF8ED048CB7BB102B56022A7BC28C900F7471CB8C4FAED38BA17D8BA222",
+                      "size":  861
+                  },
+                  {
+                      "path":  "svside/9.jpg",
+                      "sha256":  "A8798DDFC475491D1A689F22F82B1E2D583F082347074AB0D3539416E06F2F19",
+                      "size":  866
+                  },
+                  {
+                      "path":  "svside/empty.jpg",
+                      "sha256":  "E97657D9E0BC49B161707AA7B67B646D831979912819FFB5F7A647447A5ED92B",
+                      "size":  1212
                   }
               ],
-    "version":  "20261215191057"
+    "version":  "20261216062432"
 }
