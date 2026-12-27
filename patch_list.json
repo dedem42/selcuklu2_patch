@@ -1,11 +1,11 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-27 17:54:26",
+    "updated_at":  "2026-12-28 00:48:34",
     "files":  [
                   {
                       "path":  "pack/root.slk",
-                      "sha256":  "5A5AE576FF247069DB3AF4B34035265119BF07E9F747EC99D138161F63C646A3",
-                      "size":  9377005
+                      "sha256":  "F6650A828C3125747C0EDF8496540E1F2B39E4AEA611763E4A26405202F29C08",
+                      "size":  9376965
                   },
                   {
                       "path":  "pack/locale_tr.slk",
@@ -503,5 +503,5 @@
                       "size":  1212
                   }
               ],
-    "version":  "20261227175426"
+    "version":  "20261228004834"
 }
