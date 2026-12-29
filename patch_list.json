@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-28 20:51:54",
+    "updated_at":  "2026-12-29 05:51:14",
     "files":  [
                   {
                       "path":  "pack/root.slk",
@@ -24,8 +24,8 @@
                   },
                   {
                       "path":  "pack/patches.slk",
-                      "sha256":  "0E6E67FFCEE3ED0D65EEA1ECA8017D0BF13C810D06D3A1D01678A49DF6397120",
-                      "size":  75118212
+                      "sha256":  "54E85421730BA9320AA172434BE66DFB43F932BC62D1CFAE66A14D31245A3E5A",
+                      "size":  75118412
                   },
                   {
                       "path":  "icon/item/72350.tga",
@@ -503,5 +503,5 @@
                       "size":  1212
                   }
               ],
-    "version":  "20261228205154"
+    "version":  "20261229055114"
 }
