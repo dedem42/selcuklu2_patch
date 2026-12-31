@@ -1,6 +1,6 @@
 ﻿{
     "base_url":  "https://raw.githubusercontent.com/dedem42/selcuklu2_patch/main/",
-    "updated_at":  "2026-12-31 06:06:58",
+    "updated_at":  "2026-12-31 06:10:04",
     "files":  [
                   {
                       "path":  "pack/root.slk",
@@ -503,5 +503,5 @@
                       "size":  1212
                   }
               ],
-    "version":  "20261231060658"
+    "version":  "20261231061004"
 }
